@@ -1,9 +1,5 @@
 #include "level.h"
 #include "util.h"
-
-// Modular implementation using primitive arrays for map parsing and verification
-#include "level.h"
-#include "util.h"
 #include <fstream>
 #include <cstring>
 #include <cstdlib>
@@ -316,6 +312,15 @@ int textToInt(const char* val)
  while (val[i] >= '0' && val[i] <= '9')
  {
   number = number * 10 + sign * (val[i] - '0');
+  if (number > 520)
+{
+    return 520;
+}
+
+if (number < -520)
+{
+    return -520;
+}
   i++;
  }
 
@@ -475,6 +480,12 @@ bool validateStartingRoom(int startFloor, int startRoom,
  {
   return false;
  }
+ 
+ if ((startFloor == 3 && startRoom >= 2) ||
+    (startFloor == 4 && startRoom >= 3))
+{
+    return false;
+}
 
  int fIdx;
  int rIdx;
