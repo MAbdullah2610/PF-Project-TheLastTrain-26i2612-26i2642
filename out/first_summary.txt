@@ -1,0 +1,24 @@
+THE LAST TRAIN - GAME SUMMARY
+
+Result : VICTORY
+Score : 520/520
+Remaining Energy : 8
+Remaining Time : 1
+
+Objectives (1 = Yes, 0 = No)
+Master Key Collected : 1
+Clue 4 Found : 1
+Clue 2 Found : 1
+Clue 7 Found : 1
+Cabinet Unlocked : 1
+Train Key Collected : 1
+Fuse Collected : 1
+Fuse Installed : 1
+Lift Pass Collected : 1
+Lift 2 Active : 1
+Passenger Rescued : 1
+Cat Carrier Collected : 1
+Cat Secured : 1
+Train Prepared : 1
+Mission Won : 1
+Mission Failed : 0

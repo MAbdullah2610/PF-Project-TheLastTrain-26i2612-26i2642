@@ -1,0 +1,1814 @@
+Enter starting floor (1-5) and room (1-4): ===========================================
+ THE LAST TRAIN - SIMULATION INITIALIZED   
+===========================================
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 100
+Time : 50
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 99
+Time : 49
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 98
+Time : 48
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 97
+Time : 47
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 96
+Time : 46
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 95
+Time : 45
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 94
+Time : 44
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 93
+Time : 43
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 92
+Time : 42
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 91
+Time : 41
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 90
+Time : 40
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 89
+Time : 39
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 88
+Time : 38
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 87
+Time : 37
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 86
+Time : 36
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 85
+Time : 35
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 84
+Time : 34
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 83
+Time : 33
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 82
+Time : 32
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 81
+Time : 31
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 80
+Time : 30
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 79
+Time : 29
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 78
+Time : 28
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 77
+Time : 27
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 76
+Time : 26
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 75
+Time : 25
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 74
+Time : 24
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 73
+Time : 23
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 72
+Time : 22
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 71
+Time : 21
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 70
+Time : 20
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 69
+Time : 19
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 68
+Time : 18
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 67
+Time : 17
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 66
+Time : 16
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 65
+Time : 15
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 64
+Time : 14
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 63
+Time : 13
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 62
+Time : 12
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 61
+Time : 11
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 60
+Time : 10
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 59
+Time : 9
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 58
+Time : 8
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 57
+Time : 7
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 56
+Time : 6
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 55
+Time : 5
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 54
+Time : 4
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 53
+Time : 3
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 52
+Time : 2
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 51
+Time : 1
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+     R1  R2  R3  R4
+F5  [ ] [ ] [ ] [ ] 
+F4  [ ] [ ] [ ] [ ] 
+F3  [ ] [ ] [ ] [ ] 
+F2  [ ] [ ] [ ] [ ] 
+F1  [P] [ ] [ ] [ ] 
+P = Your Position
+Floor: 1
+Room : 1
+No entities in this room
+
+===== GAME MENU =====
+CHOICE  |  ACTION 
+1.       Move
+2.       Inspect room
+3.       Collect item
+4.       Use item
+5.       Unlock cabinet
+6.       Show objectives
+7.       Save game
+8.       Load game
+9.       Board train
+0.        Quit
+Enter your choice: Floor: 1
+Room : 1
+No entities in this room
+====================
+The Last Train
+====================
+Player Floor : 1
+Player Room : 1
+Energy : 50
+Time : 0
+Score : 0
+Remaining Emergency Trips : 0
+Inventory : Empty
+MISSION ENDED
