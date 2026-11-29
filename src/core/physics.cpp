@@ -1,7 +1,3 @@
-#include "physics.h"
-#include "util.h"
-
-// Movement validation and resource adjustments without structures
 
 // Movement validation and resource adjustments without structures
 #include "physics.h"
@@ -122,7 +118,13 @@ bool canTraverse(int targetFloor, int targetRoom, char connType,
    {
     return true;
    }
-   return emergencyTripsLeft > 0;
+  if (lift2Operational)
+{
+    return false;
+}
+
+return emergencyTripsLeft > 0 &&
+       hasItem(inventory, inventoryCount, ENT_EMERGENCY_CARD);
   }
   default:
    return false;
@@ -140,6 +142,10 @@ void applyScoreDelta(int& score, int deltaScore)
  {
   score = 0;
  }
+ if (score > 520)
+{
+    score = 520;
+}
 }
 bool hasItem(const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount, char itemSymbol)
 {
