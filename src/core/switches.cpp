@@ -95,4 +95,4 @@ bool verifyCabinetCode(const char* enteredCode, const bool objectives[NUM_OBJECT
  return stringEquals(enteredCode, "427");
 }
 
- lock mechanics, lifts, and cabinet verification without structures
+
